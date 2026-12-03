@@ -1,0 +1,16 @@
+﻿id_funcionario;nome_funcionario;cargo;data_admissao;ativo
+1;Mariana Oliveira;Vendedor;15/08/2023;SIM
+2;Rafael Costa;Vendedor;03-10-2023;SIM
+3;Juliana Martins;Vendedor;2024-02-05;SIM
+4;Lucas Ferreira;Vendedor;12/03/2024;SIM
+5;Camila Rocha;Vendedor;2024/05/20;SIM
+6;Pedro Henrique Alves;Vendedor;09-06-2024;SIM
+7;Beatriz Ribeiro;Vendedor;01/07/2024;SIM
+8;Amanda Sousa;Atendente;2023-11-13;SIM
+9;Tiago Mendes;Atendente;06/02/2024;SIM
+10;Larissa Nunes;Atendente;2024/04/22;SIM
+11;Felipe Barbosa;Atendente;15-07-2024;SIM
+12;Patricia Dias;Supervisor;2023-05-10;SIM
+13;Eduardo Lima;Supervisor;17/06/2023;SIM
+14;Fernanda Teixeira;Gerente;2022/09/01;SIM
+15;Ricardo Almeida;Gerente;10-01-2023;SIM
